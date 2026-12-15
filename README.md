@@ -1,6 +1,6 @@
-# Hi there 👋 I'm Shathursan Rasalingam
+# Hi, I'm Shathursan Rasalingam
 
-### Software Engineering | Artificial Intelligence | Machine Learning
+### Software Engineering | AI/ML Engineer
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shathursan-rasalingam-8066b6288/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=googlechrome&logoColor=white)](https://shathursan.divelanka.lk/)
